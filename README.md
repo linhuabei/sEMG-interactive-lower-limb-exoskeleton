@@ -1,6 +1,6 @@
 # sEMG-interactive-lower-limb-exoskeleton
 
-下肢外骨骼项目。当前仓库包含机械设计（SolidWorks）与硬件设计（原理图、FOC 工程）文件。
+下肢外骨骼项目。当前仓库包含机械设计（SolidWorks）与硬件设计（原理图、FOC 工程）文件（嘉立创EDA）。
 
 > 仓库中暂无软件、固件源码， sEMG 算法相关文件于独立仓库。
 
@@ -19,7 +19,7 @@ sEMG-interactive-lower-limb-exoskeleton/
 ├── hardware/
 │   ├── FOC_STM32F103C8T6.epro2         # FOC 工程文件
 │   ├── IMU_Schematic.pdf               # IMU 原理图
-│   └── SCH_Schematic1_2026-11-08.pdf   # 原理图
+│   └── SCH_Schematic1_2026-11-08.pdf   # FOC原理图
 └── README.md
 ```
 
