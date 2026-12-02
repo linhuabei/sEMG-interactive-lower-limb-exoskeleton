@@ -43,4 +43,5 @@ sEMG-interactive-lower-limb-exoskeleton/
 - `IMU_Schematic.pdf`：IMU 原理图，PDF 阅读器直接打开
 - `SCH_Schematic1_2026-11-08.pdf`：原理图，PDF 阅读器直接打开
 - `FOC_STM32F103C8T6.epro2`：FOC 工程文件，需用对应的 EDA 工具打开
+<img width="1149" height="1138" alt="image" src="https://github.com/user-attachments/assets/73b83018-7184-49da-8634-f1b70aa064d0" />
 
