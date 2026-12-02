@@ -31,6 +31,7 @@ sEMG-interactive-lower-limb-exoskeleton/
 - 其余为 `.SLDPRT` 零件文件（固定器、大腿动力段甲/乙、输出端垫片、胯C型乙件等）
 
 用 SolidWorks 打开 `双腿装配版.SLDASM` 查看整体装配。
+
 <img width="320" height="620" alt="外骨骼建模半边图片" src="https://github.com/user-attachments/assets/7ee8607b-5646-419a-b4b2-0912d12b9409" />
 
 
